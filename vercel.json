@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://ai-soc-backend-u13n.onrender.com/$1"
+    }
+  ]
+}
